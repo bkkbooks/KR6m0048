@@ -1,0 +1,205 @@
+canonical_identifier: bkk:krp/KR6m0048/v1
+canonical_location: https://kanripo.org/bkk/KR6m0048/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 物不遷正量論
+  identifiers:
+    alt_id:
+    - X54n0879
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X54/X54n0879.xml
+    old_id: X54n0879
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6m0048_000.yaml, hash: 'sha256:da1c34f46347c0a396434457e3e66d25785e6a707492dc6ee58bd8761d509874'}
+  - {seq: 1, filename: KR6m0048_001.yaml, hash: 'sha256:fe0252a3b6ab4b47acd7d3fb38371e2ccf4409ce03420b11e2384cf6ef4e0d9c'}
+  - {seq: 2, filename: KR6m0048_002.yaml, hash: 'sha256:212071fe8dbe0e5fbc541b49d5aa87e13f845fc09da00b11db77f2e6dc13c394'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6m0048_000.markers.yaml, hash: 'sha256:5243187a4c3e4211c9c130b26fabcb04878973e1e838f67a8d246bb859ede698'}
+  - {seq: 1, role: markers, filename: assets/KR6m0048_001.markers.yaml, hash: 'sha256:f0d5ef5b6b9c385b290e584f05217a5d1c03039af13cee3ea4762b98cf1dadbd'}
+  - {seq: 2, role: markers, filename: assets/KR6m0048_002.markers.yaml, hash: 'sha256:4c08746ba27a2062b5ec473dcf9867284de7650a21bdd80a63a20620084e791e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6m0048_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 879-A 正量論序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6m0048_X_000-mulu-2
+    span:
+    - front
+    - 602
+    - 602
+  label: No. 879-B 物不遷正量論序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0048_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 9495
+  label: 物不遷論卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0048_X_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 物不遷正量論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0048_X_001-mulu-2
+    span:
+    - body
+    - 8107
+    - 8107
+  label: 續論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 9051
+  label: 物不遷正量論卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-1
+    span:
+    - body
+    - 2007
+    - 2007
+  label: 答幻有禪師書
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-2
+    span:
+    - body
+    - 2013
+    - 2013
+  label: 答幻有禪師書
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-3
+    span:
+    - body
+    - 2290
+    - 2290
+  label: 又(其引華嚴法華等證昔物不化)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-4
+    span:
+    - body
+    - 2519
+    - 2519
+  label: 答界上座
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-5
+    span:
+    - body
+    - 2523
+    - 2523
+  label: 答界上座
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-6
+    span:
+    - body
+    - 2979
+    - 2979
+  label: 又答
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-7
+    span:
+    - body
+    - 3237
+    - 3237
+  label: 對無名尊者語(附其語)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-8
+    span:
+    - body
+    - 4116
+    - 4116
+  label: 對密藏開禪師語(附來書)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-9
+    span:
+    - body
+    - 6153
+    - 6153
+  label: 答海印大士書(附來書)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-10
+    span:
+    - body
+    - 7151
+    - 7151
+  label: 對一幻道人語
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0048_X_002-mulu-11
+    span:
+    - body
+    - 8115
+    - 8115
+  label: 雲棲律師
+  type: mulu
+  level: 1
+hash: sha256:5c3f05768c6d53a08221943835ff5a30e675dd4882b7d2d0a7f2e482c10efbd9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
