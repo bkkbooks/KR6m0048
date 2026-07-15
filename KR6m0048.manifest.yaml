@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6m0048/v1
 canonical_location: https://kanripo.org/bkk/KR6m0048/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 物不遷正量論
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6m0048_000.yaml, hash: 'sha256:9d7d4e4a29f4677a329ac9a609687ec6df07ee3dc0b6860acf3ef8d37868381b'}
-  - {seq: 1, filename: KR6m0048_001.yaml, hash: 'sha256:73e61f3005e6c7eaf14805648fdede3113993c48d21c0d0a44c91731c9de0e5b'}
-  - {seq: 2, filename: KR6m0048_002.yaml, hash: 'sha256:25b545ca2d9e2783765e3756fc7d8ce60e827aef676607b8d96835432b0b8ca1'}
+  - {seq: 0, filename: KR6m0048_000.yaml, hash: 'sha256:31bce6416207c79f163d89573d2250906212b435556e00c718684685f0bbf4f6'}
+  - {seq: 1, filename: KR6m0048_001.yaml, hash: 'sha256:9f75563784a54948493323ec0612ab9350dd1b3cba14d1884aefe653a0b0d2da'}
+  - {seq: 2, filename: KR6m0048_002.yaml, hash: 'sha256:b81078193ffe161783077a19933c7f8490ffd1f1bf9081e04227507c6007d6e5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6m0048_000.markers.yaml, hash: 'sha256:464a9694ae8da57804cfe6ba9336d1dfc8b93d9197a6159ebbd96d1bdfe68cc5'}
-  - {seq: 1, role: markers, filename: assets/KR6m0048_001.markers.yaml, hash: 'sha256:6816b32103f0e78a3a7a9b858b91411188687ff0f0e7ceb323a95a0782b2b2d9'}
-  - {seq: 2, role: markers, filename: assets/KR6m0048_002.markers.yaml, hash: 'sha256:5b12d267b8ee451616501c3ee869861953355c6c44aa9c0a06e44c1aff6a8a98'}
+  - {seq: 0, role: markers, filename: assets/KR6m0048_000.markers.yaml, hash: 'sha256:2d7f77f7b7c7d13537e3675a64daa5b276c58952ca6e1367ea75999e02b5d6dc'}
+  - {seq: 1, role: markers, filename: assets/KR6m0048_001.markers.yaml, hash: 'sha256:c0fa2d4b38274d755fbc25ca4cae68e90c3a6195ea88860505d154d27cbacde4'}
+  - {seq: 2, role: markers, filename: assets/KR6m0048_002.markers.yaml, hash: 'sha256:a21d7e834bdcc690dc21869b11cf13e2937a1758c7551cd607acad1132735b00'}
 table_of_contents:
 - ref:
     seq: 0
@@ -199,4 +199,7 @@ table_of_contents:
   label: 雲棲律師
   type: mulu
   level: 1
-hash: sha256:40cddf46d4afd2111e62f9778960ffcccb69c79dd55cb993373cc55ccbda326e
+hash: sha256:c615c57501e3bcec1e29ce09786ddd3040694da0f8d112cfd6324b21e926f5d0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
