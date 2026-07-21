@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6m0048_000.yaml, hash: 'sha256:31bce6416207c79f163d89573d2250906212b435556e00c718684685f0bbf4f6'}
+  - {seq: 0, filename: KR6m0048_000.yaml, hash: 'sha256:5f97ae004e7e2e9b1553b187058f684b56d9d5533433e0287eb4530806de9a26'}
   - {seq: 1, filename: KR6m0048_001.yaml, hash: 'sha256:9f75563784a54948493323ec0612ab9350dd1b3cba14d1884aefe653a0b0d2da'}
   - {seq: 2, filename: KR6m0048_002.yaml, hash: 'sha256:b81078193ffe161783077a19933c7f8490ffd1f1bf9081e04227507c6007d6e5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6m0048_000.markers.yaml, hash: 'sha256:2d7f77f7b7c7d13537e3675a64daa5b276c58952ca6e1367ea75999e02b5d6dc'}
+  - {seq: 0, role: markers, filename: assets/KR6m0048_000.markers.yaml, hash: 'sha256:6bdab2d4e567b00f80c99d7d321c83e3a93d7ca37c0f95b2f7a3a154f0561e9b'}
   - {seq: 1, role: markers, filename: assets/KR6m0048_001.markers.yaml, hash: 'sha256:c0fa2d4b38274d755fbc25ca4cae68e90c3a6195ea88860505d154d27cbacde4'}
   - {seq: 2, role: markers, filename: assets/KR6m0048_002.markers.yaml, hash: 'sha256:a21d7e834bdcc690dc21869b11cf13e2937a1758c7551cd607acad1132735b00'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0048_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 879-A 正量論序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0048_X_000-mulu-2
     span:
-    - front
+    - body
     - 602
     - 602
   label: No. 879-B 物不遷正量論序
@@ -199,7 +199,7 @@ table_of_contents:
   label: 雲棲律師
   type: mulu
   level: 1
-hash: sha256:c615c57501e3bcec1e29ce09786ddd3040694da0f8d112cfd6324b21e926f5d0
+hash: sha256:4744df1cd9471ea516c052f62d4ccbd9db0f0f0ad625a63678cdc2b637e3a49a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
